@@ -1,0 +1,5 @@
+fastapi==0.135.3
+uvicorn[standard]
+redis==7.4.0
+pymysql==1.2.0
+boto3==1.43.4
