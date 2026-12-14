@@ -75,7 +75,7 @@ data "aws_iam_policy_document" "github_actions_trust" {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
       values = [
-        "repo:matancyrus@80647968/aws-infra-p1@1328997431:ref:refs/heads/main"
+        "repo:matancyrus@80647968/aws-infra-p1@1459756172:ref:refs/heads/main"
       ]
     }
   }
